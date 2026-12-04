@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-Computer Systems Engineering (ISC) undergrad at **Universidad Autónoma de Tamaulipas (UAT)**, **Oracle Academy Mentee**, and Mobile Software Engineer at **Código Late**. 
+Computer Systems Engineering (ISC) Mobile Software Engineer at **Código Late**. 
 
 While I ship cross-platform mobile and backend systems in production, my core technical focus is **LLM inference internals, memory-efficient model execution, and systems programming in Rust and C++**. I enjoy working close to the metal—inspecting raw tensor layouts, analyzing low-bit quantization trade-offs, and building deterministic tooling for AI workflows.
 
@@ -83,9 +83,8 @@ While I ship cross-platform mobile and backend systems in production, my core te
 
 <div align="center">
 
-![English C1](https://img.shields.io/badge/English-C1_Advanced-1EAEFF?style=for-the-badge)
+![English B2](https://img.shields.io/badge/English-B2-1EAEFF?style=for-the-badge)
 ![Spanish Native](https://img.shields.io/badge/Spanish-Native-D71F26?style=for-the-badge)
-![Japanese](https://img.shields.io/badge/Japanese-Elementary_(Daily_Immersion)-BC002D?style=for-the-badge)
 
 </div>
 
